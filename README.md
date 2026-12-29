@@ -83,6 +83,8 @@ flowchart TD
     G --> H["🧠 RAZONAR"]
     H --> I["💡 RECORDAR"]
     I --> J["🎯 CONSOLIDAR"]
+```
+
 ---
 
 ## 📚 Recursos educativos generados
