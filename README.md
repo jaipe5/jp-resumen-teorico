@@ -83,3 +83,220 @@ flowchart TD
     G --> H["🧠 RAZONAR"]
     H --> I["💡 RECORDAR"]
     I --> J["🎯 CONSOLIDAR"]
+---
+
+## 📚 Recursos educativos generados
+
+| Nº | Recurso | Finalidad |
+|---|---|---|
+| 01 | Pregunta motivadora | Despertar curiosidad |
+| 02 | Infografía horizontal | Visualizar |
+| 03 | Esquema de pizarra | Organizar |
+| 04 | Explicación oral | Comprender |
+| 05 | Lectura teórica | Adquirir conocimientos |
+| 06 | 20 palabras clave | Identificar |
+| 07 | Conceptos y definiciones | Conocer |
+| 08 | Componentes y funciones | Comprender |
+| 09 | Memoria asociativa | Relacionar |
+| 10 | Completar frases | Recuperar |
+| 11 | Diferenciación de conceptos | Comparar |
+| 12 | Causas y consecuencias | Razonar |
+| 13 | Detectives de errores | Analizar |
+| 14 | Preguntas encadenadas | Explicar |
+| 15 | Mapa conceptual | Estructurar |
+| 16 | Reto de memoria | Recordar |
+| 17 | Repaso espaciado | Consolidar |
+| 18 | Solucionario y calificación | Evaluar |
+
+---
+
+## 🧩 Memoria asociativa
+
+Una de las estrategias centrales de esta metodología
+consiste en relacionar tres elementos fundamentales.
+
+**CONCEPTO + VERBO + INFORMACIÓN ESENCIAL**
+
+| Concepto | Verbo | Información esencial |
+|---|---|---|
+| Procesador | Ejecutar | Instrucciones |
+| Memoria RAM | Mantener | Datos en uso |
+| SSD | Conservar | Información persistente |
+| Sistema operativo | Administrar | Recursos |
+| Controlador | Facilitar | Comunicación con dispositivos |
+
+El objetivo es facilitar la recuperación de conocimientos
+mediante asociaciones breves, precisas y significativas.
+
+---
+
+## 🔎 Razonamiento lógico
+
+El alumnado desarrolla progresivamente la capacidad
+de comprender y justificar las relaciones causales.
+
+**CAUSA → MECANISMO → CONSECUENCIA**
+
+| Causa | Mecanismo | Consecuencia |
+|---|---|---|
+| RAM insuficiente | Mayor paginación en disco | Posible ralentización |
+| Disco lleno | Falta de espacio | Dificultad para guardar archivos |
+| Controlador incompatible | Comunicación incorrecta | Fallos del dispositivo |
+
+---
+
+## 🏆 Reto de memoria 5-3-2-1
+
+Actividad individual de recuperación sin consultar
+apuntes ni utilizar herramientas externas.
+
+| Cantidad | Conocimiento |
+|---:|---|
+| 5 | Conceptos fundamentales |
+| 3 | Componentes y funciones |
+| 2 | Diferencias entre conceptos |
+| 1 | Razonamiento lógico justificado |
+
+---
+
+## 📊 Sistema de evaluación
+
+| Actividad | Puntuación |
+|---|---:|
+| Identificación de palabras | 1,00 |
+| Conceptos y definiciones | 1,50 |
+| Componentes y funciones | 1,00 |
+| Memoria asociativa | 1,00 |
+| Completar frases | 0,50 |
+| Diferenciación de conceptos | 1,00 |
+| Razonamiento lógico | 1,50 |
+| Detección de errores | 1,00 |
+| Mapa conceptual | 0,50 |
+| Recuperación de memoria | 1,00 |
+| **TOTAL** | **10,00** |
+
+---
+
+## ⏳ Recuperación y repaso espaciado
+
+La metodología contempla la recuperación de los
+conocimientos en diferentes momentos.
+
+| Momento | Estrategia |
+|---|---|
+| Final de la sesión | Reto de memoria |
+| Siguiente sesión | Preguntas orales |
+| Una semana | Completar conceptos |
+| Dos semanas | Diferenciación y asociación |
+| Un mes | Recuperación acumulativa |
+| Antes del examen | Repaso global |
+
+---
+
+## 🤖 Utilización con inteligencia artificial
+
+El archivo [SKILL.md](SKILL.md) contiene las instrucciones
+pedagógicas de esta metodología.
+
+### Instalación
+
+1. Pulsar el botón verde Code.
+2. Seleccionar Download ZIP.
+3. Descomprimir el archivo descargado.
+4. Localizar el archivo SKILL.md.
+5. Importar el skill en una plataforma compatible
+   siguiendo sus instrucciones de instalación.
+
+También es posible utilizar el contenido de SKILL.md
+como instrucciones para un asistente de inteligencia
+artificial.
+
+### Ejemplo 1. Fundamentos de Hardware
+
+> Utiliza jp-resumen-teorico para preparar una sesión
+> de 110 minutos sobre Software base para alumnos
+> de primer curso de ASIR.
+
+### Ejemplo 2. Aplicaciones Ofimáticas
+
+> Utiliza jp-resumen-teorico para desarrollar el tema
+> Fórmulas y funciones en LibreOffice Calc para SMR1.
+
+### Ejemplo 3. Montaje y Mantenimiento
+
+> Genera una sesión de aprendizaje teórico activo
+> sobre los componentes de la placa base.
+
+---
+
+## 🏫 Ámbitos de aplicación
+
+- Formación Profesional de Grado Básico.
+- Formación Profesional de Grado Medio.
+- Formación Profesional de Grado Superior.
+- Educación Secundaria.
+- Formación técnica y profesional.
+
+Especialmente orientado a la familia profesional
+de Informática y Comunicaciones.
+
+---
+
+## 📂 Estructura del repositorio
+
+| Archivo | Descripción |
+|---|---|
+| [SKILL.md](SKILL.md) | Instrucciones pedagógicas |
+| [agents](agents/) | Configuración del asistente |
+| [assets](assets/) | Recursos gráficos |
+| [README.md](README.md) | Presentación del proyecto |
+
+---
+
+## 👨‍🏫 Autor
+
+### Prof. Jaime Pérez Egas
+
+Profesor de Formación Profesional.
+
+Áreas de interés docente:
+
+- Informática y Comunicaciones.
+- Fundamentos de Hardware.
+- Aplicaciones Ofimáticas.
+- Montaje y Mantenimiento de Equipos.
+- Sistemas Operativos.
+- Inteligencia Artificial aplicada a la educación.
+- Innovación metodológica y aprendizaje activo.
+
+GitHub: [jaipe5](https://github.com/jaipe5)
+
+---
+
+## © Autoría y derechos
+
+**© 2026 Jaime Pérez Egas.**
+
+Diseño pedagógico, organización y desarrollo de la
+propuesta JP · Resumen Teórico Activo.
+
+Se reconocen las aportaciones de las teorías y
+estrategias pedagógicas preexistentes en las que
+se fundamenta esta propuesta.
+
+---
+
+<div align="center">
+
+## 🎓 JP · RESUMEN TEÓRICO ACTIVO
+
+**Ver · Escuchar · Leer · Escribir**
+
+**Relacionar · Explicar · Razonar · Recordar**
+
+*La tecnología al servicio del aprendizaje.*
+
+**Prof. Jaime Pérez Egas · 2026**
+
+</div>
+    
