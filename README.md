@@ -8,6 +8,7 @@
 ![Idioma](https://img.shields.io/badge/Idioma-Español-green)
 ![IA](https://img.shields.io/badge/IA-Aplicada_a_la_Educación-purple)
 ![Autor](https://img.shields.io/badge/Autor-Jaime_Pérez_Egas-orange)
+[![Licencia CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC_BY--SA_4.0-0077B6)](LICENSE)
 
 **Diseño pedagógico del Prof. Jaime Pérez Egas**
 
@@ -278,6 +279,14 @@ GitHub: [jaipe5](https://github.com/jaipe5)
 ## © Autoría y derechos
 
 **© 2026 Jaime Pérez Egas.**
+
+Los textos originales de esta guía y las instrucciones del skill se publican bajo
+[Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+Puedes compartirlos y adaptarlos, incluso con fines comerciales. Al hacerlo,
+reconoce la autoría, enlaza la licencia e indica los cambios. Si distribuyes
+una adaptación, compártela bajo la misma licencia.
+
+[Consulta la licencia y la atribución sugerida](LICENSE).
 
 Diseño pedagógico, organización y desarrollo de la
 propuesta JP · Resumen Teórico Activo.
